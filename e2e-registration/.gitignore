@@ -1,0 +1,16 @@
+.env
+.created_users.json
+.pytest_cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+bin/
+obj/
+.idea/
+.vs/
+.vscode/
+playwright-report/
+test-results/
+.coverage
+htmlcov/

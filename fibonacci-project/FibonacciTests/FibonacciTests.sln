@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FibonacciTests", "FibonacciTests\FibonacciTests.csproj", "{05D0F534-A8AD-4DE3-B323-F74024F60EEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FibonacciApp", "..\FibonacciApp\FibonacciApp\FibonacciApp.csproj", "{678916FF-E313-8ED1-2EF7-18230D241C0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05D0F534-A8AD-4DE3-B323-F74024F60EEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05D0F534-A8AD-4DE3-B323-F74024F60EEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05D0F534-A8AD-4DE3-B323-F74024F60EEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05D0F534-A8AD-4DE3-B323-F74024F60EEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{678916FF-E313-8ED1-2EF7-18230D241C0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{678916FF-E313-8ED1-2EF7-18230D241C0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{678916FF-E313-8ED1-2EF7-18230D241C0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{678916FF-E313-8ED1-2EF7-18230D241C0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E880B160-2E25-49CF-AA65-62AFAAEC926C}
+	EndGlobalSection
+EndGlobal
